@@ -20,3 +20,14 @@ LO will begin fetching the appropriate events/orgs based on your fetch date and 
 The fetching may take from a few seconds to a few minutes depending on how far back you set the fetch date and how many events/groups have been created/updated since that time. Once the fetch completes you will see a pop-up button that looks like this:
 
 ![](https://github.com/LiquidChurch/lqd-outreach/blob/master/assets/help/events-sync-fetch-complete-0-24-0.JPG)
+
+Note that this fetching pulls the events/orgs into a temporary table. You cannot actually see these events/orgs within the LO user interface at this point, they need further processing.
+
+# Configuring Fetch Data Sync Filter
+Since CCB doesn't allow us to be very specific in which events/orgs it returns in response to our initial fetch request, there is a high likelihood that a number of the events/orgs in our temporary table are not ones we actually want to display using LO. This is why the data is first placed into a temporary table.
+
+Now that we have the data in a temporary table in WP we can perform more advanced filtering which will let us find only the events/orgs we actually want to post.
+
+Below the fetch events and groups from date section we have the sync type and fetched data sync filter. At this time we will not discuss the sync types and will leave it as the default of bulk.
+
+Below this section we have the fetched data sync filter and this is where we will direct our attention now.
