@@ -30,4 +30,18 @@ Now that we have the data in a temporary table in WP we can perform more advance
 
 Below the fetch events and groups from date section we have the sync type and fetched data sync filter. At this time we will not discuss the sync types and will leave it as the default of bulk.
 
-Below this section we have the fetched data sync filter and this is where we will direct our attention now.
+Below this section we have the fetch data sync filter and this is where we will direct our attention now.
+
+![](https://github.com/LiquidChurch/lqd-outreach/blob/master/assets/help/events-sync-fetch-data-filter-0-24-0.JPG)
+
+The Fetch Data Sync Filter provides us with a number of ways to filter out unwanted events/orgs:
+
+1. Select Group - We can select a specific group to which the events are attached and only that group and its associated events will be synced. For example, one might have a group "LOVE WEEK" which is the "parent" of all the LOVE WEEK events.
+1. Select Group Type - Each group can be a member of a group type. One can select a specific group type to import - for example, outreach groups may be in their group type of "Outreach" - in which case we can ignore the other groups and only pull data from the "Outreach" group type.
+1. Select Department - These might include, for example: Kids, High School, Support Groups, etc.
+1. Filter by Start Date - Usually we will only want events that are going to occur in the future, not those that have already past.
+1. Filter by End Date - Depending on how far out you schedule events in the future you may not want all events to appear in LO.
+
+These filters can be operated together. In other words, one can choose to set a group type, start date, and end date and LO will only sync those events/groups which actually match those criteria.
+
+Once we have set our filters (if any) we can choose to synchronize the data from the temporary table into the actual LO table by clicking on Sync All.
