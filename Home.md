@@ -11,3 +11,15 @@ Liquid Outreach (lqd-outreach) is a WordPress plugin that:
 7. Allows advanced filtering/sorting of outreach events/partner organizations.
 8. Provides integration with Church Community Builder via CCB's API.
 9. Provides advanced back-end configuration and management options.
+
+# Shortcodes
+
+There are three basic shortcodes for Liquid Outreach:
+
+1. lo_header_element - Displays a page header image
+2. lo_nav_element - Displays the navigation for outreach
+3. lo_categories_element - Displays the categories for outreach
+
+If you want to have a sub-set of events displayed you can use the parameter categories with any of these shortcodes, e.g.:
+
+    [lo_header_element categories="love-week"]
