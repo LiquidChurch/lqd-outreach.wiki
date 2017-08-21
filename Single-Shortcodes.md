@@ -1,5 +1,5 @@
 # Overview
-There are a large number of shortcodes available for use with the LO plugin. This page will document them and the functionality they provide.
+At times one may want to display a single event, category, or partner organization and not showing any other events, categories, or partner organizations. When this is the desired behavior one can use one of the following shortcodes.
 
 # Single Event Shortcode
 Allows one to add a single event to a page.
