@@ -3,6 +3,7 @@ The Liquid Outreach Plugin offers a search shortcode which can be inserted on an
 
 # Basic Shortcode
 To implement the shortcode on a page add:
+
     [lo_event_search]
 
 # Shortcode Parameters
