@@ -7,7 +7,7 @@ The events list view actually utilizes the search shortcode. You can find comple
 # Categories Shortcode
 Will display categories as large image buttons.
 
-[lo_event_categories]
+    [lo_event_categories]
 
 In addition one can customize the display using the following options:
 
@@ -18,7 +18,7 @@ In addition one can customize the display using the following options:
 # Partner Organizations Shortcode
 Will display a list of all the partner organizations.
 
-[lo_event_partner_list]
+    [lo_event_partner_list]
 
 In addition one can customize the display using the following options:
 1. disable_header (true/false)
