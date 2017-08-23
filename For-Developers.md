@@ -26,3 +26,6 @@ Searching for these in the above referenced CCB API documentation is one of the 
 1. Event Profiles (event_profiles) - Returns all profiles that have been created or modified since a specified date.
 1. Group Profile From ID (group_profile_from_id) - Returns a group profile for a specified ID. NOTE: Images have to be cached on the WP side as the URLs provided by CCB expire.
 1. Individual Profile From ID (individual_profile_from_id) - Returns an individual's profile for a provided ID.
+
+# CCB doesn't have the concept of Partner Organizations, how are you making Partner Organizations?
+For our purposes the Group that created the Event is considered a Partner Organization. In order to make this work you should have Groups for each Partner Organization and have the events related to that Partner Organization created by the Group you created to represent the Partner Organization.
