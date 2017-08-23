@@ -17,3 +17,12 @@ When we perform a Sync, the specified records (based on the filters we set) are 
 1. wp_posts
 1. wp_postmeta
 Once they have been imported into wp_posts and wp_postmeta one still needs to publish the posts that have been created before the events/groups will show on the front-end. By default all posts/orgs are created with a status of Draft, this allows one to further refine which events/orgs are published and to edit the posts and the associated meta data.
+
+# What CCB API Services Are Utilized By the Liquid Outreach Plugin?
+Searching for these in the above referenced CCB API documentation is one of the easiest ways to find the relevant documents. Unfortunately, the CCB API docs are one big file without a hyperlinked Table of Contents, making navigating the API docs difficult.
+1. Attendance Profile (attendance_profile) - Returns attendance info. regarding a specific occurrence of an event.
+1. Attendance Profiles (attendance_profiles) - Returns attendance info. regarding events that occurred within a date range.
+1. Event Profile (event_profile) - Returns the profile for a specific event identified by ID.
+1. Event Profiles (event_profiles) - Returns all profiles that have been created or modified since a specified date.
+1. Group Profile From ID (group_profile_from_id) - Returns a group profile for a specified ID. NOTE: Images have to be cached on the WP side as the URLs provided by CCB expire.
+1. Individual Profile From ID (individual_profile_from_id) - Returns an individual's profile for a provided ID.
