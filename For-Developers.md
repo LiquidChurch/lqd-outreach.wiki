@@ -29,3 +29,32 @@ Searching for these in the above referenced CCB API documentation is one of the 
 
 # CCB doesn't have the concept of Partner Organizations, how are you making Partner Organizations?
 For our purposes the Group that created the Event is considered a Partner Organization. In order to make this work you should have Groups for each Partner Organization and have the events related to that Partner Organization created by the Group you created to represent the Partner Organization.
+
+# What Are the Post Meta Associated With An Individual Event?
+1. lo_ccb_events_weekday_name - Day of the week the event is occurring on.
+1. lo_ccb_events_team_lead_phone - Phone Number of the Team Lead.
+1. lo_ccb_events_team_lead_lname - Last Name of Team Lead.
+1. lo_ccb_events_team_lead_fname - First Name of Team Lead.
+1. lo_ccb_events_team_lead_id - CCB Profile ID for the Team Lead.
+1. lo_ccb_events_team_lead_email - Email Address of the Team Lead.
+1. lo_ccb_events_start_date - In Unix Time, the start date for the event.
+1. lo_ccb_events_register_url - The URL to the form for registering for the event. NOTE: The Gravity Form integration if using our CCB <--> Gravity Forms plugin (CCBravity) uses a different field, ccb_events_gform
+1. lo_ccb_events_openings - The number of available spots left for this particular event. NOTE: Besides numeric values this can have a setting of no-limit or expired.
+1. lo_ccb_events_kid_friendly - yes/no.
+1. lo_ccb_events_image_id - The ID of the image provided by CCB. NOTE: These images expire very quickly, that is why we cache them on the WP side.
+1. lo_ccb_events_image - Our locally cached copy of the image for an event.
+1. lo_ccb_events_group_id - The ID of the Group to which the Event belongs.
+1. lo_ccb_events_gform - If using CCBravity, the Gravity <--> CCB integration we created as a separate plugin, this is the form ID in Gravity Forms of the form you'll be using with this particular event.
+1. lo_ccb_events_costs - The cost associated with the event.
+1. lo_ccb_events_city - The city in which the event is occurring.
+1. lo_ccb_events_ccb_event_id - The Event ID in CCB for this particular event.
+1. lo_ccb_events_address - The full address including city, state, zip for the event.
+
+# What Are the Post Meta Associated With A Partner Organization?
+1. lo_ccb_event_partner_email - The email address of our contact at the Partner Organization.
+1. lo_ccb_event_partner_group_id - The Group ID of the Partner Organization in CCB.
+1. lo_ccb_event_partner_image - The image associated with this Partner Organization.
+1. lo_ccb_event_partner_location - A serialized version of the address of the Partner Organization.
+1. lo_ccb_event_partner_phone - The phone number of our contact at the Partner Organization.
+1. lo_ccb_event_partner_team_leader - The first and last name of our contact at the Partner Organization.
+1. lo_ccb_event_partner_team_leader_id - The ID in CCB of our contact at the Partner Organization.
