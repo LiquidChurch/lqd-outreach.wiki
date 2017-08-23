@@ -2,7 +2,7 @@
 In this article I will attempt to hit on a few topics of interest to developers looking to edit the code for Liquid Outreach.
 
 # Where is the CCB API Documentation?
-There are a few places the CCB API documentation can be accessed, I recommend going straight to the documents hosted on AWS: [https://designccb.s3.amazonaws.com/helpdesk/files/official_docs/api.html]
+There are a few places the CCB API documentation can be accessed, I recommend going straight to the documents hosted on AWS: [https://designccb.s3.amazonaws.com/helpdesk/files/official_docs/api.html](https://designccb.s3.amazonaws.com/helpdesk/files/official_docs/api.html)
 
 # How is Data Synced to the Application
 ## From CCB API to WP Temporary Tables
