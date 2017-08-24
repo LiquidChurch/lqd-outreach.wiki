@@ -8,7 +8,7 @@ Thank you for being willing to help us test the Liquid Outreach Plugin (LOP). Th
 In this document we will discuss how LOP works, what needs testing, and how to report issues as you find them.
 
 # Sign Up for GitHub
-We keep track of issues using GitHub's Issues. If you look towards the top of this page you will see a menu tab Issues. Open this tab to view a list of the existing issues, to add comments, and to report issues you discover. Please take a few moments to review the existing issues to ensure that what you have found hasn't already been reported. Keeping the list of issues succinct is a big help!
+We keep track of issues using [GitHub's Issues](https://github.com/LiquidChurch/lqd-outreach/issues). If you look towards the top of this page you will see a menu tab Issues. Open this tab to view a list of the existing issues, to add comments, and to report issues you discover. Please take a few moments to review the existing issues to ensure that what you have found hasn't already been reported. Keeping the list of issues succinct is a big help!
 
 # How to Report an Issue
 You can help us resolve issues more quickly by providing us with detailed reports on the issues you encounter. For example, this message is not particularly helpful:
